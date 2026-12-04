@@ -1,20 +1,14 @@
 {
-  "schema_version": 1,
-  "channel": "official",
-  "updated_at": "2026-11-19T18:15:00Z",
   "apps": [
     {
-      "id": "org-byos-nouveau-driver",
-      "title": "Driver Nouveau (NVIDIA)",
-      "version": "1.0.0",
-      "min_byos_version": "2026.11",
-      "max_byos_version": null,
       "author": "byOS Project",
       "category": "Sistema & Drivers",
-      "summary": "Instala e ativa os drivers open-source Nouveau (Mesa, Vulkan NVK e XWayland) para GPUs NVIDIA no byOS.",
+      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-official/main/packages/org-byos-nouveau-driver.byt",
       "format": "BYOSPKG2",
-      "sha256": "28ee35f46e15107aa6aa1c4f4911ec8ed21c52be2ab0f1d5e21ee711027dab8a",
-      "size_bytes": 2033,
+      "icon": "icons/org-byos-nouveau-driver.svg",
+      "id": "org-byos-nouveau-driver",
+      "max_byos_version": null,
+      "min_byos_version": "2026.11",
       "path": "packages/org-byos-nouveau-driver.byt",
       "permissions": [
         "sys.gpu",
@@ -22,23 +16,21 @@
         "ui.notify",
         "system.exec"
       ],
-      "icon": "icons/org-byos-nouveau-driver.svg",
-      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-official/main/packages/org-byos-nouveau-driver.byt"
+      "sha256": "28ee35f46e15107aa6aa1c4f4911ec8ed21c52be2ab0f1d5e21ee711027dab8a",
+      "size_bytes": 2033.0,
+      "summary": "Instala e ativa os drivers open-source Nouveau (Mesa, Vulkan NVK e XWayland) para GPUs NVIDIA no byOS.",
+      "title": "Driver Nouveau (NVIDIA)",
+      "version": "1.0.0"
     },
     {
-      "id": "bystudio",
-      "title": "ByStudio",
-      "version": "2.0.0",
-      "icon": "icons/bystudio.svg",
-      "min_byos_version": "2026.11",
-      "max_byos_version": null,
       "author": "byOS",
-      "publisher_github": "Diegopam",
       "category": "Desenvolvimento",
-      "summary": "IDE & Compilador .byt nativo para desenvolver, assinar e testar aplicativos no byOS.",
+      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-official/main/packages/bystudio.byt",
       "format": "BYOSPKG2",
-      "sha256": "da451ff9a556e6dad46bd62620e9aa8dc3c067d7c966195ce0e51b1af1f6a6dd",
-      "size_bytes": 11067,
+      "icon": "icons/bystudio.svg",
+      "id": "bystudio",
+      "max_byos_version": null,
+      "min_byos_version": "2026.11",
       "path": "packages/bystudio.byt",
       "permissions": [
         "fs.read",
@@ -46,7 +38,38 @@
         "package.build",
         "ui.notify"
       ],
-      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-official/main/packages/bystudio.byt"
+      "publisher_github": "Diegopam",
+      "sha256": "da451ff9a556e6dad46bd62620e9aa8dc3c067d7c966195ce0e51b1af1f6a6dd",
+      "size_bytes": 11067.0,
+      "summary": "IDE & Compilador .byt nativo para desenvolver, assinar e testar aplicativos no byOS.",
+      "title": "ByStudio",
+      "version": "2.0.0"
+    },
+    {
+      "author": "Diego",
+      "category": "Utilitários",
+      "download_url": "https://raw.githubusercontent.com/Diegopam/byos-store-official/main/packages/by-usb-flasher.byt",
+      "format": "BYOSPKG2",
+      "icon": "icons/by-usb-flasher.svg",
+      "id": "by-usb-flasher",
+      "max_byos_version": null,
+      "min_byos_version": "2026.12.3",
+      "path": "packages/by-usb-flasher.byt",
+      "permissions": [
+        "fs.read",
+        "sys.storage",
+        "sys.usb.write",
+        "ui.toast"
+      ],
+      "publisher_github": "Diegopam",
+      "sha256": "02d9e5340f30ce02acd1e3acfcbf67d99f0bef49f3a53868f93684d6b01bbddb",
+      "size_bytes": 6095.0,
+      "summary": "Gravador nativo de imagens ISO, IMG, GZ e XZ em pendrives USB com verificação SHA-256 e proteção contra gravação em discos do sistema.",
+      "title": "Gravador USB (byOS)",
+      "version": "1.0.0"
     }
-  ]
+  ],
+  "channel": "official",
+  "schema_version": 1.0,
+  "updated_at": "2026-12-04T01:45:28Z"
 }
